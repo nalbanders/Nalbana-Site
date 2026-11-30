@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-11-24",
+  updated: "2026-11-30",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,17 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-11-30", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "6-1", status: "Completed",
+      sessionResult: "W",
+      units: [
+        { type: "Set", result: "W", score: "6-1" }
+      ],
+      excluded: "",
+      notes: "First match back after the Phu Quoc break. User felt sluggish and miscalibrated and conditions were windy, but still won impressively 6-1. Started the set hitting spots and served very well; roughly three serves were unreturned across the games won. Charles commented, 'you just get everything back and deep,' likely reflecting improved defensive depth and backhand reliability. User intentionally used shorter angles frequently, especially into the wind. New tactical focus: develop the backhand short roll / short angle as an attacking weapon rather than only a neutral or defensive shot."
+    },
     {
       date: "2026-11-24", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
