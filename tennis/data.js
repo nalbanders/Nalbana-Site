@@ -22,7 +22,7 @@ window.TENNIS_HQ_DATA = {
         { type: "Set", result: "W", score: "6-1" }
       ],
       excluded: "",
-      notes: "First match back after the Phu Quoc break. User felt sluggish and miscalibrated and conditions were windy, but still won impressively 6-1. Started the set hitting spots and served very well; roughly three serves were unreturned across the games won. Charles commented, 'you just get everything back and deep,' likely reflecting improved defensive depth and backhand reliability. User intentionally used shorter angles frequently, especially into the wind. New tactical focus: develop the backhand short roll / short angle as an attacking weapon rather than only a neutral or defensive shot."
+      notes: "First match back after the Phu Quoc break. User felt sluggish and miscalibrated and conditions were windy, but still won impressively 6-1. Started the set hitting spots and served very well; roughly three serves were unreturned across the games won. Charles commented, 'you just get everything back and deep,' likely reflecting improved defensive depth and backhand reliability. Despite the patience, this was still a highly offensive performance with many winners, especially off the forehand. Specific finishing shots included two drop-shot winners, one lob winner, and one backhand short-roll winner. User intentionally used shorter angles frequently, especially into the wind. New tactical focus: develop the backhand short roll / short angle as an attacking weapon rather than only a neutral or defensive shot."
     },
     {
       date: "2026-11-24", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
