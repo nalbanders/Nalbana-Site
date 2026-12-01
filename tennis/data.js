@@ -8,7 +8,7 @@ window.TENNIS_HQ_DATA = {
   },
   focuses: [
     { area: "Return", status: "Priority", detail: "Too many netted or short bunt returns get punished by stronger players. Bias toward compact, assertive neutralization—especially deep middle." },
-    { area: "Short balls", status: "Decision rule", detail: "Low = heavy crosscourt roll. Clean sitter = DTL / backhand side. Awkward or late decision = heavy middle." },
+    { area: "Short balls", status: "Decision rule", detail: "Low = heavy crosscourt roll. Clean sitter = DTL / backhand side. Awkward or late decision = heavy middle. Against defensive/loopy opponents like Charles or Brother, deliberately keep some balls low and slightly short to pull them forward, force a lifted reply, then attack the next ball." },
     { area: "Serve", status: "Trending up", detail: "Loose arm + hit up. Back-leg load / knee bend to create reverse shoulder tilt, then long-lever whip." },
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
