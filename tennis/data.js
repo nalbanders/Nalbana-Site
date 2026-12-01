@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-11-30",
+  updated: "2026-12-01",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,17 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-01", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "6-0", status: "Completed",
+      sessionResult: "W",
+      units: [
+        { type: "Set", result: "W", score: "6-0" }
+      ],
+      excluded: "",
+      notes: "Dominant 6-0 win. Charles missed a lot, but explicitly attributed some of that pressure to user 'getting everything back.' In the opening game Charles led 40-15; user ground out the comeback to break, and the match felt largely controlled from there. Serve was not a major factor: only three service games, one serving into the sun, and user never really warmed up or needed to serve aggressively. Tried only a couple of flat serves; one was an ace up the T to close the set. Balls were new but already poofed/fluffy, so user mostly defended and counterattacked rather than forcing offense. When attackable balls appeared, user still took them aggressively and hit plenty of winners with strong racket-face control. Notable patterns included two drop-shot winners and wide short angles. Charles also said he felt that whenever he left a ball short or sitting, user would punish it with pace or angle."
+    },
     {
       date: "2026-11-30", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
