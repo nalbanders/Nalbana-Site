@@ -9,7 +9,7 @@ window.TENNIS_HQ_DATA = {
   focuses: [
     { area: "Return", status: "Priority", detail: "Too many netted or short bunt returns get punished by stronger players. Bias toward compact, assertive neutralization—especially deep middle." },
     { area: "Short balls", status: "Decision rule", detail: "Low = heavy crosscourt roll. Clean sitter = DTL / backhand side. Awkward or late decision = heavy middle. Against defensive/loopy opponents like Charles or Brother, deliberately keep some balls low and slightly short to pull them forward, force a lifted reply, then attack the next ball." },
-    { area: "Serve", status: "Trending up", detail: "Loose arm + hit up. Back-leg load / knee bend to create reverse shoulder tilt, then long-lever whip." },
+    { area: "Serve", status: "Trending up", detail: "Loose arm + hit up. Back-leg load / knee bend to create reverse shoulder tilt, then long-lever whip. Current grip cue: slightly more continental / almost past continental with a little extra wrist tuck to protect the arm and avoid a waiter’s-tray position. This seems to increase spin and effectiveness on the hard spin first serve, though it may make the pure flat serve a bit harder to access." },
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
