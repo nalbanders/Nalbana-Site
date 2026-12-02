@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-01",
+  updated: "2026-12-02",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,17 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-02", opponent: "Andrew", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "6-4", status: "Completed",
+      sessionResult: "W",
+      units: [
+        { type: "Set", result: "W", score: "6-4" }
+      ],
+      excluded: "",
+      notes: "CEEC final rematch. Andrew had been eager to replay after saying the tournament final was an off day and that he had been playing well since, so user viewed this as a meaningful test. User won 6-4. Andrew made many forehand errors and user increasingly exploited that wing. Serve was a major strength: estimated 80%+ first-serve rate, lots of spin and pace, plenty of free points and +1 opportunities, and essentially no flat-serve attempts. Andrew continued to use a chop return frequently, which remained a weakness. User's backhand felt off all day and had to be worked around. Andrew has an almost pro-level first serve, but user produced a meaningful number of high-quality / 'hero' returns. User also felt he was the harder grinder overall. Missed chances included being up 2-0, 0-30 and not converting, plus another break opportunity from 0-40, making the final 6-4 tighter than it might have been."
+    },
     {
       date: "2026-12-01", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
