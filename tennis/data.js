@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-02",
+  updated: "2026-12-03",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,17 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-03", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "6-1", status: "Completed",
+      sessionResult: "W",
+      units: [
+        { type: "Set", result: "W", score: "6-1" }
+      ],
+      excluded: "",
+      notes: "Recorded the full set as game-by-game clips. Serve was shaky early after experimenting during warmup while waiting for Dat to arrive; it took time to recalibrate. The cue that finally clicked was a looser wrist with a somewhat flatter-feeling delivery. Once the serve and timing settled, the match became dominant. Groundstrokes felt excellent with full trust in the racket setup. Backhand increasingly feels like a real weapon / cheat code: user is getting easy height, angle, and depth without needing to force the stroke. After the shaky start, user felt in complete control."
+    },
     {
       date: "2026-12-02", opponent: "Andrew", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
