@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-03",
+  updated: "2026-12-05",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,17 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-05", opponent: "Bao", level: "Pro / Very High", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 7-4", status: "Completed",
+      sessionResult: "W",
+      units: [
+        { type: "Tiebreak", result: "W", score: "7-4" }
+      ],
+      excluded: "",
+      notes: "Training session with Bao (self-described 5.5 / Pro–Very High). Work included rallying, volleys, forehand crosscourt, backhand crosscourt, and serve practice. Finished with a tiebreak that user won 7-4. Qualitative notes to be added."
+    },
     {
       date: "2026-12-03", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
