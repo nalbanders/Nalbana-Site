@@ -22,7 +22,7 @@ window.TENNIS_HQ_DATA = {
         { type: "Tiebreak", result: "W", score: "7-4" }
       ],
       excluded: "",
-      notes: "Training session with Bao (self-described 5.5 / Pro–Very High). Work included rallying, volleys, forehand crosscourt, backhand crosscourt, and serve practice. Finished with a tiebreak that user won 7-4. Qualitative notes to be added."
+      notes: "Training session with Bao (self-described 5.5 / Pro–Very High). Work included rallying, volleys, forehand crosscourt, backhand crosscourt, and serve practice. Finished with a tiebreak that user won 7-4. Balls were dead as usual with Bao, which made it easier to swing out aggressively; forehand felt very confident and user was absolutely clocking it in rally drills. This raised the question of whether a slightly firmer / higher-tension setup might better support the emerging higher-RHS game, though dead-ball conditions may be exaggerating the benefit. Backhand make rate was a point of pride: still a bit sloppy at times, with the most common miss coming when the arms pull out of the stroke too early, but overall solid. User is testing a slight bottom-hand grip adjustment to close the face a touch more and control flyers; early impression is promising. Serve was effective while experimenting with multiple styles. Current serve challenge is locating the aggressive slice serve reliably. Emerging weapon over the past few days: backhand slice up the line from midcourt, described as feeling like throwing a dart; hit a killer winner with it today."
     },
     {
       date: "2026-12-03", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
