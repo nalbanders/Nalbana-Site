@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-05",
+  updated: "2026-12-06",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,24 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-06", opponent: "Derek", level: "Unknown", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 10-2", status: "Completed",
+      sessionResult: "W",
+      units: [{ type: "Tiebreak", result: "W", score: "10-2" }],
+      excluded: "",
+      notes: "Wet-weather session with fluffed, damp balls after roughly an hour of hard rally practice. User focused on keeping racket-head speed high and was absolutely ripping the ball, similar to the Bao session. Beat Derek 10-2."
+    },
+    {
+      date: "2026-12-06", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 7-10", status: "Completed",
+      sessionResult: "L",
+      units: [{ type: "Tiebreak", result: "L", score: "7-10" }],
+      excluded: "",
+      notes: "Same wet-weather session with fluffed, damp balls, following about an hour of big-hitting rally practice. Lost 7-10 to Charles in a result that felt surprising given recent dominance in the matchup. User made many unforced errors; likely contributors were fatigue and carrying the high-RHS rally-practice mindset into competitive points without enough margin/discipline."
+    },
     {
       date: "2026-12-05", opponent: "Bao", level: "Pro / Very High", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
