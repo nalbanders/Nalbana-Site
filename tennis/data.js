@@ -20,7 +20,7 @@ window.TENNIS_HQ_DATA = {
       sessionResult: "W",
       units: [{ type: "Tiebreak", result: "W", score: "10-8" }],
       excluded: "",
-      notes: "Lesson at ACTN with Coach Dang. User played one of Dang's junior coaches in a 10-point tiebreak and won 10-8. Additional lesson notes to be added."
+      notes: "Lesson at ACTN with Coach Dang on ACTN's ultra-fast courts, which require adjustment for user and are the junior coach's familiar home conditions. User played one of Dang's junior coaches in a 10-point tiebreak and won 10-8. Lesson focus was situational ball recognition and patterning: prioritize crosscourt depth with shape on neutral balls, then use short-roll angles or attack DTL off either wing when the incoming ball is shorter or wider. For the DTL ball, Dang taught an advanced cue of kicking the back leg out through the shot; this movement felt natural to user."
     },
     {
       date: "2026-12-06", opponent: "Derek", level: "Unknown", era: "Stabilized", period: "Unknown",
