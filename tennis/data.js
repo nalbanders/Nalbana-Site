@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-06",
+  updated: "2026-12-08",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,15 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-08", opponent: "ACTN Junior Coach", level: "Pro / Very High", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 10-8", status: "Completed",
+      sessionResult: "W",
+      units: [{ type: "Tiebreak", result: "W", score: "10-8" }],
+      excluded: "",
+      notes: "Lesson at ACTN with Coach Dang. User played one of Dang's junior coaches in a 10-point tiebreak and won 10-8. Additional lesson notes to be added."
+    },
     {
       date: "2026-12-06", opponent: "Derek", level: "Unknown", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
