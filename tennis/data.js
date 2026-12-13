@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-11",
+  updated: "2026-12-13",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,33 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-13", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 10-5", status: "Completed",
+      sessionResult: "W",
+      units: [{ type: "Tiebreak", result: "W", score: "10-5" }],
+      excluded: "",
+      notes: "Straightforward competitive tiebreak win. User felt there was nothing especially notable technically; mainly used existing advantages well. Serve felt good but not exceptional."
+    },
+    {
+      date: "2026-12-13", opponent: "Tony", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 10-7", status: "Completed",
+      sessionResult: "W",
+      units: [{ type: "Tiebreak", result: "W", score: "10-7" }],
+      excluded: "",
+      notes: "Competitive tiebreak win over Tony, a very good new USA player. Nothing especially notable technically; user mainly used existing advantages. Serve felt good but not great."
+    },
+    {
+      date: "2026-12-13", opponent: "Andrew", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "TB 10-4", status: "Completed",
+      sessionResult: "W",
+      units: [{ type: "Tiebreak", result: "W", score: "10-4" }],
+      excluded: "",
+      notes: "Strong tiebreak win over Andrew. User felt the main positive was returning Andrew's huge first serve well. Serve felt good but not great; otherwise the session was mostly about using existing advantages efficiently rather than any new technical breakthrough."
+    },
     {
       date: "2026-12-11", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
