@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,15 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {
+      date: "2026-12-14", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Morning",
+      racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
+      score: "6-1", status: "Completed",
+      sessionResult: "W",
+      units: [{ type: "Set", result: "W", score: "6-1" }],
+      excluded: "",
+      notes: "10 AM match on low sleep, post-diarrhea, and feeling groggy. User had been overanalyzing the serve and experimenting with new things, so effectively did not have a reliable first serve and had to earn far more points from the baseline/return side. Forehand was devastating, especially crosscourt with margin; Charles, like Andrew, often had to open up into a defensive forehand slice, which generally left user in control of the point. Backhand started rock solid and user was winning backhand-to-backhand exchanges with Charles, something that would have felt unlikely a few months earlier, though the backhand broke down somewhat for a two-game stretch. Return felt very strong, particularly on the forehand side. User won all of the very tight deuce games."
+    },
     {
       date: "2026-12-13", opponent: "Dat", level: "Advanced / Similar", era: "Stabilized", period: "Unknown",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
