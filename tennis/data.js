@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-14",
+  updated: "2026-12-15",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,7 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-15",opponent: "Coach Dang",level: "Pro / Very High",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "0-6",status: "Completed",sessionResult: "L",units: [{type: "Set",result: "L",score: "0-6"}],excluded: "",notes: "Lesson with Coach Dang followed by a requested competitive set, lost 0-6. User had game points in the first two or three games but Dang was clearly at a much higher level. Dang praised the return as very very good and said the serve was good with no need to change it, suggesting mixing in some second serves as first serves. Dang consistently exposed the user's close-baseline positioning and tendency to drift forward with deep balls. Lesson work included volleys and backhand; key high-backhand cue was to continue aiming high over the net rather than hitting downward. Racket setup assumed unchanged."},
     {
       date: "2026-12-14", opponent: "Charles", level: "Advanced / Similar", era: "Stabilized", period: "Morning",
       racket: "Aero 98", setup: "Aero 98 · Tour Bite Soft",
