@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-15",
+  updated: "2026-12-16",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,8 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-16",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Morning",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-5",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-5"}],excluded: "",notes: "Routine tiebreak win; serve felt on."},
+    {date: "2026-12-16",opponent: "Jerel",level: "Advanced / Similar",era: "Stabilized",period: "Morning",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-0",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-0"}],excluded: "",notes: "New opponent, young, very fit, talented, self-described 4.5, appeared somewhat rusty. User felt first-time opponents can be surprised by his game. Serve was on. Opponent tier provisional."},
     {date: "2026-12-15",opponent: "Jean Claude",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "6-4",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-4"}],excluded: "",notes: "New opponent, last year's CEEC champion and this year's doubles finalist (as reported by user). User felt he had the edge but hit too many short balls that Jean Claude could punish and missed several +1 shots. User recalls giving away two games from 40-15, a potentially recurring conversion issue. Forehand was devastating. Serve felt like a breakthrough with a more vertical jump and improved contact angle/timing. Racket setup assumed unchanged."},
     {date: "2026-12-15",opponent: "Coach Dang",level: "Pro / Very High",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "0-6",status: "Completed",sessionResult: "L",units: [{type: "Set",result: "L",score: "0-6"}],excluded: "",notes: "Lesson with Coach Dang followed by a requested competitive set, lost 0-6. User had game points in the first two or three games but Dang was clearly at a much higher level. Dang praised the return as very very good and said the serve was good with no need to change it, suggesting mixing in some second serves as first serves. Dang consistently exposed the user's close-baseline positioning and tendency to drift forward with deep balls. Lesson work included volleys and backhand; key high-backhand cue was to continue aiming high over the net rather than hitting downward. Racket setup assumed unchanged."},
     {
