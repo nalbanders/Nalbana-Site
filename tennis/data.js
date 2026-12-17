@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,7 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-17",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "6-3, TB 7-4",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-3"},{type: "Tiebreak",result: "W",score: "7-4"}],excluded: "",notes: "User did not feel he played particularly well, but the serve advantage helped carry both wins. Racket setup assumed unchanged."},
     {date: "2026-12-16",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Morning",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-5, 10-4",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-5"}, {type: "Tiebreak",result: "W",score: "10-4"}],excluded: "",notes: "Won first breaker 10-5. Dat requested another and user won 10-4; serve was particularly dominant."},
     {date: "2026-12-16",opponent: "Jerel",level: "Advanced / Similar",era: "Stabilized",period: "Morning",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-0",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-0"}],excluded: "",notes: "New opponent, young, very fit, talented, self-described 4.5, appeared somewhat rusty. User felt first-time opponents can be surprised by his game. Serve was on. Opponent tier provisional."},
     {date: "2026-12-15",opponent: "Jean Claude",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "6-4",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-4"}],excluded: "",notes: "New opponent, last year's CEEC champion and this year's doubles finalist (as reported by user). User felt he had the edge but hit too many short balls that Jean Claude could punish and missed several +1 shots. User recalls giving away two games from 40-15, a potentially recurring conversion issue. Forehand was devastating. Serve felt like a breakthrough with a more vertical jump and improved contact angle/timing. Racket setup assumed unchanged."},
