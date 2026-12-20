@@ -1,5 +1,5 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-19",
+  updated: "2026-12-20",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 21, losses: 3 },
@@ -13,6 +13,7 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-20",opponent: "Andrew",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Pure Strike Team",setup: "Modified Pure Strike Team 100 · string setup unconfirmed",score: "6-4",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-4"}],excluded: "Second set stopped at 2-2; excluded entirely at user's request.",notes: "Andrew played with user's Pure Aero while user used modified Strike. Serve felt substantially more natural with Strike, a preference user expects to persist. Little perceived tradeoff on other strokes; forehand incrementally less lethal but still sufficient. Noticeably less arm pain, possibly due to fewer serve misses; user notes matchup-specific effects are possible."},
     {date: "2026-12-19",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-5",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-5"}],excluded: "",notes: "Fresh strings felt very good, with lots of spin. String model and tension assumed unchanged."},
     {date: "2026-12-19",opponent: "Song",level: "Intermediate and Below",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-4",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-4"}],excluded: "",notes: "Fresh strings felt very good, with lots of spin. String model and tension assumed unchanged."},
     {date: "2026-12-17",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "6-3, TB 7-4",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-3"},{type: "Tiebreak",result: "W",score: "7-4"}],excluded: "",notes: "User did not feel he played particularly well, but the serve advantage helped carry both wins. Racket setup assumed unchanged. User had no legs, took a painful spill after his foot got caught, and made more errors than desired. Felt Dat benefited from fortunate mishit returns off good serves. User feels his competitive floor has risen enough that losing a set to Dat would now require a particularly off day, consistent with recent results."},
