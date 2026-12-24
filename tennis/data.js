@@ -1,10 +1,10 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   trackingStart: "2026-10-14",
   records: {
-    sets: { wins: 21, losses: 3 },
-    superTiebreaks: { wins: 15, losses: 1 },
-    combined: { wins: 32, losses: 4 }
+    sets: { wins: 34, losses: 4 },
+    superTiebreaks: { wins: 33, losses: 3 },
+    combined: { wins: 67, losses: 7 }
   },
   focuses: [
     { area: "Return", status: "Priority", detail: "Too many netted or short bunt returns get punished by stronger players. Bias toward compact, assertive neutralization—especially deep middle." },
@@ -13,6 +13,7 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-24",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-3, TB 10-7",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-3"},{type: "Tiebreak",result: "W",score: "10-7"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-23",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-1, TB 10-2",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-1"},{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-20",opponent: "Andrew",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Pure Strike Team",setup: "Modified Pure Strike Team 100 · string setup unconfirmed",score: "6-4",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-4"}],excluded: "Second set stopped at 2-2; excluded entirely at user's request.",notes: "Andrew played with user's Pure Aero while user used modified Strike. Serve felt substantially more natural with Strike, a preference user expects to persist. Little perceived tradeoff on other strokes; forehand incrementally less lethal but still sufficient. Noticeably less arm pain, possibly due to fewer serve misses; user notes matchup-specific effects are possible. User gained confidence that his fundamentals transfer across frames and felt return of serve was noticeably strong. Missed many +1 or similar finishing opportunities. Recalled losing or nearly losing service games from 40-15 on two occasions, and failing to capitalize on 0-30 on Andrew's serve. Felt 6-2 was achievable, while acknowledging Andrew frequently bailed himself out with big serves. Conversion of advantageous positions remains a recurring development priority. User won numerous extra points through scrambling, an increasingly typical strength that user believes is mentally draining for opponents. Passing shots were particularly effective against Andrew; user attributes this in part to the Pure Strike's control. Won numerous extra points through scrambling, increasingly a recurring strength. User believes the repeated recovery of seemingly finished points is mentally draining for opponents."},
     {date: "2026-12-19",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Aero 98",setup: "Aero 98 · Tour Bite Soft",score: "TB 10-5",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-5"}],excluded: "",notes: "Fresh strings felt very good, with lots of spin. String model and tension assumed unchanged."},
