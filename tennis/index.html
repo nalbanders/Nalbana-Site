@@ -68,7 +68,7 @@ input:focus,select:focus{border-color:var(--green2)}
 
 .table-shell{border:1px solid var(--line);border-radius:16px;overflow:auto;background:#0b1710}
 table{width:100%;border-collapse:collapse;table-layout:fixed;min-width:1140px}
-col.opp{width:144px} col.session{width:260px} col.date{width:112px} col.level{width:145px} col.sets{width:126px} col.tbs{width:154px} col.games{width:80px} col.status{width:95px} col.expand{width:44px}
+col.date{width:80px} col.opp{width:140px} col.result-col{width:65px} col.session{width:230px} col.level{width:140px} col.sets{width:126px} col.tbs{width:140px} col.games{width:80px} col.status{width:95px} col.expand{width:44px}
 th,td{padding:10px 11px;border-bottom:1px solid #1a3123;text-align:left;vertical-align:middle}
 th{position:sticky;top:0;background:#13251b;color:#9fb0a4;font-size:9px;letter-spacing:.09em;text-transform:uppercase;z-index:2;white-space:nowrap}
 tbody tr.data-row{cursor:pointer}
@@ -80,9 +80,9 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .opp-cell{font-weight:800;white-space:normal;overflow-wrap:anywhere}
 .session-score,.units-cell,.date-cell{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
 .session-score{font-weight:700}
-.score-line{display:flex;align-items:flex-start;gap:9px}
-.score-line .result{flex:none;min-width:22px;text-align:center;border:1px solid currentColor;border-radius:6px;font-size:11px;line-height:20px}
-.score-text{min-width:0;flex:1;font-variant-numeric:tabular-nums}
+.result-cell{text-align:center}
+.result-cell .result{display:inline-block;min-width:24px;text-align:center;border:1px solid currentColor;border-radius:6px;font-size:11px;line-height:21px}
+.session-score{font-variant-numeric:tabular-nums}
 .unit-list{display:flex;flex-wrap:wrap;gap:4px}
 .unit-chip{display:inline-block;max-width:100%;white-space:normal;border:1px solid #2b4b37;border-radius:999px;padding:3px 6px;font-size:11px;overflow-wrap:anywhere}
 .unit-chip.w{color:var(--green);border-color:#2d6a42}.unit-chip.l{color:var(--red);border-color:#6d3939}
@@ -115,8 +115,10 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .toolbar{grid-template-columns:1fr 1fr}
  .toolbar input{grid-column:1/-1}
  .detail-grid{grid-template-columns:1fr}
- col.opp{width:112px} col.session{width:218px}
- th,td{padding:9px 8px}
+ table{min-width:975px}
+ col.date{width:64px} col.opp{width:88px} col.result-col{width:54px} col.session{width:144px}
+ th,td{padding:9px 7px}
+ .date-cell{font-size:12px}
 }
 </style>
 </head>
@@ -232,10 +234,10 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   <section class="table-shell">
     <table>
       <colgroup>
-        <col class="opp"><col class="session"><col class="date"><col class="level"><col class="sets"><col class="tbs"><col class="games"><col class="status"><col class="expand">
+        <col class="date"><col class="opp"><col class="result-col"><col class="session"><col class="level"><col class="sets"><col class="tbs"><col class="games"><col class="status"><col class="expand">
       </colgroup>
       <thead>
-        <tr><th>Opponent</th><th>Result / score</th><th>Date</th><th>Level</th><th>Sets</th><th>Tiebreaks</th><th>Games</th><th>Status</th><th></th></tr>
+        <tr><th>Date</th><th>Name</th><th class="result-cell">Results</th><th>Score</th><th>Level</th><th>Sets</th><th>Tiebreaks</th><th>Games</th><th>Status</th><th></th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
@@ -403,14 +405,26 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     });
   }
 
+  function shortDate(value){
+    const date=String(value??"");
+    const year=String(D.updated??"").slice(0,4);
+    const m=date.match(/^(\d{4})-(\d{2})-(\d{2})(\s+approx\.)?$/);
+    if(m){
+      const months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      if(months[Number(m[2])-1]) return months[Number(m[2])-1]+" "+Number(m[3])+(m[1]!==year?" ’"+m[1].slice(-2):"")+(m[4]?" ~":"");
+    }
+    return year&&date.endsWith(" "+year)?date.slice(0,-5):date;
+  }
+
   function renderRows(){
     const rows=filteredSessions();
     $("#rows").innerHTML=rows.map((s,i)=>{
       const r=sessionResult(s), id="d"+i;
       return '<tr class="data-row" data-detail="'+id+'">'
+        +'<td class="date-cell" title="'+esc(s.date)+'">'+esc(shortDate(s.date))+'</td>'
         +'<td class="opp-cell">'+esc(s.opponent)+'</td>'
-        +'<td class="session-score"><div class="score-line"><span class="result '+r+'" aria-label="'+(s.competitiveSession===false?"Practice":r==="W"?"Win":r==="L"?"Loss":"Tie / unfinished")+'">'+(s.competitiveSession===false?"—":r)+'</span><span class="score-text">'+esc(s.score||"Score not recorded")+'</span></div></td>'
-        +'<td class="date-cell">'+esc(s.date)+'</td>'
+        +'<td class="result-cell"><span class="result '+r+'" aria-label="'+(s.competitiveSession===false?"Practice":r==="W"?"Win":r==="L"?"Loss":"Tie / unfinished")+'">'+(s.competitiveSession===false?"—":r)+'</span></td>'
+        +'<td class="session-score">'+esc(s.score||"Score not recorded")+'</td>'
         +'<td><span class="status-chip">'+esc(s.level||"Unclassified")+'</span></td>'
         +'<td class="units-cell">'+unitChips(s,"set")+'</td>'
         +'<td class="units-cell">'+unitChips(s,"tb")+'</td>'
@@ -418,7 +432,7 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
         +'<td><span class="status-chip">'+esc(s.status)+'</span></td>'
         +'<td><span class="chev">›</span></td>'
         +'</tr>'
-        +'<tr class="detail-row" id="'+id+'"><td colspan="9"><div class="detail-grid">'
+        +'<tr class="detail-row" id="'+id+'"><td colspan="10"><div class="detail-grid">'
         +'<div><div class="detail-label">Equipment</div><div class="detail-value">'+esc(s.setup)+'</div><div class="detail-label" style="margin-top:10px">Day / night</div><div class="detail-value">'+esc(s.period)+'</div></div>'
         +'<div><div class="detail-label">Notes</div><div class="detail-value">'+esc(s.notes)+(s.excluded?'<div class="excluded">'+esc(s.excluded)+'</div>':'')+'</div></div>'
         +'</div></td></tr>';
