@@ -253,7 +253,7 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     const sets=s.units.filter(u=>u.type==="Set");
     const sw=sets.filter(u=>u.result==="W").length, sl=sets.filter(u=>u.result==="L").length;
     if(sw!==sl) return sw>sl?"W":"L";
-    const tbs=s.units.filter(u=>/TB/i.test(u.type));
+    const tbs=s.units.filter(u=>/TB|Tiebreak/i.test(u.type));
     const tw=tbs.filter(u=>u.result==="W").length, tl=tbs.filter(u=>u.result==="L").length;
     if(tw!==tl) return tw>tl?"W":"L";
     if(/^Won\b/i.test(s.score)) return "W";
@@ -281,7 +281,7 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   }
   function unitRecord(sessions,type){
     let w=0,l=0;
-    sessions.forEach(s=>s.units.filter(u=>type==="set"?u.type==="Set":/TB/i.test(u.type)).forEach(u=>u.result==="W"?w++:l++));
+    sessions.forEach(s=>s.units.filter(u=>type==="set"?u.type==="Set":/TB|Tiebreak/i.test(u.type)).forEach(u=>u.result==="W"?w++:l++));
     return {w,l};
   }
   function sessionRecord(sessions){
@@ -356,7 +356,7 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   }
 
   function unitChips(s,type){
-    const units=s.units.filter(u=>type==="set"?u.type==="Set":/TB/i.test(u.type));
+    const units=s.units.filter(u=>type==="set"?u.type==="Set":/TB|Tiebreak/i.test(u.type));
     if(!units.length) return "—";
     return units.map(u=>'<span class="unit-chip '+(u.result==="W"?"w":"l")+'">'+esc(u.result)+" "+esc(u.score)+'</span>').join("");
   }
@@ -376,8 +376,8 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     if(drill==="session-t") return s.competitiveSession!==false && r==="T";
     if(drill==="set-w") return s.units.some(u=>u.type==="Set"&&u.result==="W");
     if(drill==="set-l") return s.units.some(u=>u.type==="Set"&&u.result==="L");
-    if(drill==="tb-w") return s.units.some(u=>/TB/i.test(u.type)&&u.result==="W");
-    if(drill==="tb-l") return s.units.some(u=>/TB/i.test(u.type)&&u.result==="L");
+    if(drill==="tb-w") return s.units.some(u=>/TB|Tiebreak/i.test(u.type)&&u.result==="W");
+    if(drill==="tb-l") return s.units.some(u=>/TB|Tiebreak/i.test(u.type)&&u.result==="L");
     if(drill==="overall-w") return s.units.some(u=>u.result==="W");
     if(drill==="overall-l") return s.units.some(u=>u.result==="L");
     if(drill==="games-all") return gameSegments(s).length>0;
