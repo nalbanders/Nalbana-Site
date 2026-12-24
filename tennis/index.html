@@ -67,8 +67,8 @@ input:focus,select:focus{border-color:var(--green2)}
 .tab.active{background:var(--text);color:#07110c;border-color:var(--text);font-weight:800}
 
 .table-shell{border:1px solid var(--line);border-radius:16px;overflow:auto;background:#0b1710}
-table{width:100%;border-collapse:collapse;table-layout:fixed;min-width:1040px}
-col.result{width:58px} col.date{width:108px} col.opp{width:150px} col.level{width:145px} col.session{width:auto} col.sets{width:130px} col.tbs{width:130px} col.games{width:90px} col.status{width:95px} col.expand{width:44px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;min-width:1140px}
+col.opp{width:144px} col.session{width:260px} col.date{width:112px} col.level{width:145px} col.sets{width:126px} col.tbs{width:154px} col.games{width:80px} col.status{width:95px} col.expand{width:44px}
 th,td{padding:10px 11px;border-bottom:1px solid #1a3123;text-align:left;vertical-align:middle}
 th{position:sticky;top:0;background:#13251b;color:#9fb0a4;font-size:9px;letter-spacing:.09em;text-transform:uppercase;z-index:2;white-space:nowrap}
 tbody tr.data-row{cursor:pointer}
@@ -77,9 +77,14 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .result{font-weight:900}
 .result.W{color:var(--green)} .result.L{color:var(--red)} .result.T{color:var(--amber)}
 .date-cell{font-variant-numeric:tabular-nums;color:#c7d3cb}
-.opp-cell{font-weight:800}
+.opp-cell{font-weight:800;white-space:normal;overflow-wrap:anywhere}
+.session-score,.units-cell,.date-cell{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
 .session-score{font-weight:700}
-.unit-chip{display:inline-block;border:1px solid #2b4b37;border-radius:999px;padding:3px 6px;font-size:9px;margin-right:3px}
+.score-line{display:flex;align-items:flex-start;gap:9px}
+.score-line .result{flex:none;min-width:22px;text-align:center;border:1px solid currentColor;border-radius:6px;font-size:11px;line-height:20px}
+.score-text{min-width:0;flex:1;font-variant-numeric:tabular-nums}
+.unit-list{display:flex;flex-wrap:wrap;gap:4px}
+.unit-chip{display:inline-block;max-width:100%;white-space:normal;border:1px solid #2b4b37;border-radius:999px;padding:3px 6px;font-size:11px;overflow-wrap:anywhere}
 .unit-chip.w{color:var(--green);border-color:#2d6a42}.unit-chip.l{color:var(--red);border-color:#6d3939}
 .games-cell{font-variant-numeric:tabular-nums}
 .status-chip{display:inline-block;border:1px solid #314a39;border-radius:999px;padding:3px 6px;font-size:9px;color:#b9c7be}
@@ -110,6 +115,8 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .toolbar{grid-template-columns:1fr 1fr}
  .toolbar input{grid-column:1/-1}
  .detail-grid{grid-template-columns:1fr}
+ col.opp{width:112px} col.session{width:218px}
+ th,td{padding:9px 8px}
 }
 </style>
 </head>
@@ -225,10 +232,10 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   <section class="table-shell">
     <table>
       <colgroup>
-        <col class="result"><col class="date"><col class="opp"><col class="level"><col class="session"><col class="sets"><col class="tbs"><col class="games"><col class="status"><col class="expand">
+        <col class="opp"><col class="session"><col class="date"><col class="level"><col class="sets"><col class="tbs"><col class="games"><col class="status"><col class="expand">
       </colgroup>
       <thead>
-        <tr><th>R</th><th>Date</th><th>Opponent</th><th>Level</th><th>Session score</th><th>Sets</th><th>Tiebreaks</th><th>Games</th><th>Status</th><th></th></tr>
+        <tr><th>Opponent</th><th>Result / score</th><th>Date</th><th>Level</th><th>Sets</th><th>Tiebreaks</th><th>Games</th><th>Status</th><th></th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
@@ -358,7 +365,11 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   function unitChips(s,type){
     const units=s.units.filter(u=>type==="set"?u.type==="Set":/TB|Tiebreak/i.test(u.type));
     if(!units.length) return "—";
-    return units.map(u=>'<span class="unit-chip '+(u.result==="W"?"w":"l")+'">'+esc(u.result)+" "+esc(u.score)+'</span>').join("");
+    return '<div class="unit-list">'+units.map(u=>{
+      const raw=String(u.score??"").trim();
+      const score=!raw||/^(win|loss|score unknown)$/i.test(raw)?"score unknown":raw;
+      return '<span class="unit-chip '+(u.result==="W"?"w":"l")+'">'+esc(u.result)+" "+esc(score)+'</span>';
+    }).join("")+'</div>';
   }
 
   function gamesForSession(s){
@@ -397,18 +408,17 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     $("#rows").innerHTML=rows.map((s,i)=>{
       const r=sessionResult(s), id="d"+i;
       return '<tr class="data-row" data-detail="'+id+'">'
-        +'<td class="result '+r+'">'+r+'</td>'
-        +'<td class="date-cell">'+esc(s.date)+'</td>'
         +'<td class="opp-cell">'+esc(s.opponent)+'</td>'
+        +'<td class="session-score"><div class="score-line"><span class="result '+r+'" aria-label="'+(s.competitiveSession===false?"Practice":r==="W"?"Win":r==="L"?"Loss":"Tie / unfinished")+'">'+(s.competitiveSession===false?"—":r)+'</span><span class="score-text">'+esc(s.score||"Score not recorded")+'</span></div></td>'
+        +'<td class="date-cell">'+esc(s.date)+'</td>'
         +'<td><span class="status-chip">'+esc(s.level||"Unclassified")+'</span></td>'
-        +'<td class="session-score">'+esc(s.score)+'</td>'
-        +'<td>'+unitChips(s,"set")+'</td>'
-        +'<td>'+unitChips(s,"tb")+'</td>'
+        +'<td class="units-cell">'+unitChips(s,"set")+'</td>'
+        +'<td class="units-cell">'+unitChips(s,"tb")+'</td>'
         +'<td class="games-cell">'+gamesForSession(s)+'</td>'
         +'<td><span class="status-chip">'+esc(s.status)+'</span></td>'
         +'<td><span class="chev">›</span></td>'
         +'</tr>'
-        +'<tr class="detail-row" id="'+id+'"><td colspan="10"><div class="detail-grid">'
+        +'<tr class="detail-row" id="'+id+'"><td colspan="9"><div class="detail-grid">'
         +'<div><div class="detail-label">Equipment</div><div class="detail-value">'+esc(s.setup)+'</div><div class="detail-label" style="margin-top:10px">Day / night</div><div class="detail-value">'+esc(s.period)+'</div></div>'
         +'<div><div class="detail-label">Notes</div><div class="detail-value">'+esc(s.notes)+(s.excluded?'<div class="excluded">'+esc(s.excluded)+'</div>':'')+'</div></div>'
         +'</div></td></tr>';
