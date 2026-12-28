@@ -275,6 +275,7 @@ td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
       const m=u.score.match(/(\d+)\s*[-–]\s*(\d+)/);
       return m?[+m[1],+m[2]]:null;
     }).filter(Boolean);
+    if(Array.isArray(s.partialGames)) seg.push(...s.partialGames);
     if(s.date==="2026-11-17" && s.opponent==="Dat") seg.push([4,1]);
     if(s.date==="2026-11-15" && s.opponent==="Dat") seg.push([4,0]);
     if(s.date==="2026-11-13" && s.opponent==="Dat") seg.push([5,3]);
