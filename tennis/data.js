@@ -1,10 +1,10 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   trackingStart: "2026-10-14",
   records: {
     sets: { wins: 35, losses: 4 },
-    superTiebreaks: { wins: 33, losses: 3 },
-    combined: { wins: 68, losses: 7 }
+    superTiebreaks: { wins: 34, losses: 4 },
+    combined: { wins: 69, losses: 8 }
   },
   focuses: [
     { area: "Return", status: "Priority", detail: "Too many netted or short bunt returns get punished by stronger players. Bias toward compact, assertive neutralization—especially deep middle." },
@@ -13,6 +13,8 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-29",opponent: "ACTN Junior Coach",level: "Pro / Very High",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 10-2",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Lesson tiebreak; racket and string setup not yet confirmed."},
+    {date: "2026-12-29",opponent: "Coach Dang",level: "Pro / Very High",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 7-10",status: "Completed",sessionResult: "L",units: [{type: "Tiebreak",result: "L",score: "7-10"}],excluded: "",notes: "Lesson tiebreak; racket and string setup not yet confirmed."},
     {date: "2026-12-28",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-0, 3-0 (unfinished)",status: "Stopped early",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-0"}],partialGames: [[3,0]],excluded: "Second set unfinished; counts toward games only, not the completed-set record.",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-24",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-3, TB 10-7",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-3"},{type: "Tiebreak",result: "W",score: "10-7"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-23",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-1, TB 10-2",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-1"},{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
