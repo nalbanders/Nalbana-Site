@@ -1,18 +1,19 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   trackingStart: "2026-10-14",
   records: {
-    sets: { wins: 35, losses: 4 },
+    sets: { wins: 36, losses: 4 },
     superTiebreaks: { wins: 40, losses: 4 },
-    combined: { wins: 75, losses: 8 }
+    combined: { wins: 76, losses: 8 }
   },
   focuses: [
     { area: "Return", status: "Priority", detail: "Too many netted or short bunt returns get punished by stronger players. Bias toward compact, assertive neutralization—especially deep middle." },
     { area: "Short balls", status: "Decision rule", detail: "Low = heavy crosscourt roll. Clean sitter = DTL / backhand side. Awkward or late decision = heavy middle. Against defensive/loopy opponents like Charles or Brother, deliberately keep some balls low and slightly short to pull them forward, force a lifted reply, then attack the next ball." },
-    { area: "Serve", status: "Trending up", detail: "Loose arm + hit up. Back-leg load / knee bend to create reverse shoulder tilt, then long-lever whip. Current grip cue: slightly more continental / almost past continental with a little extra wrist tuck to protect the arm and avoid a waiter’s-tray position. This seems to increase spin and effectiveness on the hard spin first serve, though it may make the pure flat serve a bit harder to access." },
+    { area: "Serve", status: "Trending up", detail: "Dec 31 breakthrough: truly loose/dead-feeling hitting arm creates a noticeable whip effect. Loose arm + hit up. Back-leg load / knee bend to create reverse shoulder tilt, then long-lever whip. Current grip cue: slightly more continental / almost past continental with a little extra wrist tuck to protect the arm and avoid a waiter’s-tray position. This seems to increase spin and effectiveness on the hard spin first serve, though it may make the pure flat serve a bit harder to access." },
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2026-12-31",opponent: "D7 Doubles Group Player",level: "Intermediate and Below",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-0",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-0"}],excluded: "",notes: "Intermediate opponent from the District 7 doubles group. Only one game reached deuce. Serve breakthrough: a truly loose, dead-feeling hitting arm produced a noticeable whip effect. Racket and string setup not confirmed."},
     {date: "2026-12-30",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 10-2",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-30",opponent: "Andrew",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 10-3, 10-7, 10-3, 10-4, 10-2",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-3"},{type: "Tiebreak",result: "W",score: "10-7"},{type: "Tiebreak",result: "W",score: "10-3"},{type: "Tiebreak",result: "W",score: "10-4"},{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-29",opponent: "ACTN Junior Coach",level: "Pro / Very High",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 10-2",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Lesson tiebreak; racket and string setup not yet confirmed."},
