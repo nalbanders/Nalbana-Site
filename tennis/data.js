@@ -1,10 +1,10 @@
 window.TENNIS_HQ_DATA = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   trackingStart: "2026-10-14",
   records: {
-    sets: { wins: 36, losses: 4 },
+    sets: { wins: 37, losses: 4 },
     superTiebreaks: { wins: 40, losses: 4 },
-    combined: { wins: 76, losses: 8 }
+    combined: { wins: 77, losses: 8 }
   },
   focuses: [
     { area: "Return", status: "Priority", detail: "Too many netted or short bunt returns get punished by stronger players. Bias toward compact, assertive neutralization—especially deep middle." },
@@ -13,6 +13,7 @@ window.TENNIS_HQ_DATA = {
     { area: "Closing games", status: "Priority", detail: "Recent leakage from 30-0 / 40-0 leads. Keep first-strike intent without overplaying scoreboard situations." }
   ],
   sessions: [
+    {date: "2027-01-01",opponent: "Kien",level: "Pro / Very High",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-2",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-2"}],excluded: "",notes: "Rematch with the coach who won 6-4 on Nov 13. First-serve quality was below usual, but spin was good. Stayed calm from the baseline, patiently constructed points, created opportunities and converted them. Prioritized depth to deny Kien's exceptional drop shots, lobs and deep push-slices to the corners. Kien also made many errors. Racket and string setup not yet confirmed."},
     {date: "2026-12-31",opponent: "D7 Doubles Group Player",level: "Intermediate and Below",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "6-0",status: "Completed",sessionResult: "W",units: [{type: "Set",result: "W",score: "6-0"}],excluded: "",notes: "Intermediate opponent from the District 7 doubles group. Only one game reached deuce. Serve breakthrough: a truly loose, dead-feeling hitting arm produced a noticeable whip effect. Racket and string setup not confirmed."},
     {date: "2026-12-30",opponent: "Dat",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 10-2",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
     {date: "2026-12-30",opponent: "Andrew",level: "Advanced / Similar",era: "Stabilized",period: "Unknown",racket: "Unknown",setup: "Unconfirmed",score: "TB 10-3, 10-7, 10-3, 10-4, 10-2",status: "Completed",sessionResult: "W",units: [{type: "Tiebreak",result: "W",score: "10-3"},{type: "Tiebreak",result: "W",score: "10-7"},{type: "Tiebreak",result: "W",score: "10-3"},{type: "Tiebreak",result: "W",score: "10-4"},{type: "Tiebreak",result: "W",score: "10-2"}],excluded: "",notes: "Racket and string setup not yet confirmed."},
