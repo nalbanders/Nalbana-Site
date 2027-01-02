@@ -66,7 +66,7 @@ Each sub-page is a single HTML file with:
 
 ## Authentication
 
-- **Password:** `1986`
+- **Password:** `1984` (rotated 2027-01-02 to drop Intra Cleaning; session key `nalbana_auth_2027`, 30-day localStorage — owner.html has its own)
 - **Mechanism:** `sessionStorage` key `nalbana_auth = '1'`
 - Authenticate once on any page → all other pages in the same browser tab skip the password wall
 - Direct navigation to a sub-page URL (fresh tab) → password required
